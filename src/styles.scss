@@ -1,1 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+/* src/styles.css */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #0d0d14; /* Dark background for the whole page */
+  font-family: 'Poppins', sans-serif; /* Clean font */
+}

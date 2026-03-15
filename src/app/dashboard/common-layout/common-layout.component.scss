@@ -1,0 +1,41 @@
+// .layout {
+//   height: 100vh;
+//   display: flex;
+//   flex-direction: column;
+// }
+
+// .main-container {
+//   display: flex;
+//   flex: 1;
+// }
+
+// .content {
+//   flex: 1;
+//   padding: 20px;
+//   transition: all 0.3s ease;
+// }
+
+// .full-width {
+//   margin-left: 80px;
+// }
+
+
+
+
+.dashboard-layout {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f7fa;
+}
+
+.body-container {
+  display: flex;
+  flex: 1;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}

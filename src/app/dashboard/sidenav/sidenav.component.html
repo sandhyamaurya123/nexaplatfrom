@@ -1,0 +1,25 @@
+<div class="crm-sidebar">
+
+  <div class="sidebar-title">
+    CRM Dashboard
+  </div>
+
+  <div *ngFor="let section of menuItems" class="menu-section">
+
+    <div class="section-title">
+      {{ section.section }}
+    </div>
+
+    <div 
+      *ngFor="let item of section.items"
+      class="menu-item"
+      [class.active]="isActive(item.route)"
+      (click)="navigate(item.route)"
+    >
+      <span class="icon">{{ item.icon }}</span>
+      <span>{{ item.label }}</span>
+    </div>
+
+  </div>
+
+</div>

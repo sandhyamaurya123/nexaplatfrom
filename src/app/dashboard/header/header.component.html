@@ -1,0 +1,43 @@
+<div class="layout">
+
+  <!-- Sidebar -->
+  <div class="sidebar" [class.collapsed]="isCollapsed">
+
+    <div class="logo">
+      <span *ngIf="!isCollapsed">NexaPlatform</span>
+      <span *ngIf="isCollapsed">NP</span>
+    </div>
+
+    <ul class="menu">
+      <li routerLink="/dashboard">Dashboard</li>
+      <li routerLink="/users">Users</li>
+      <li routerLink="/settings">Settings</li>
+    </ul>
+
+  </div>
+
+  <!-- Main Section -->
+  <div class="main">
+
+    <!-- Header -->
+    <div class="header">
+
+      <button nz-button nzType="text" (click)="toggleSidebar()">
+       <span nz-icon nzType="menu-fold"></span>
+      </button>
+
+      <div class="header-right">
+        <span class="username">Welcome, Sandhya</span>
+        <button nz-button nzType="primary" nzDanger (click)="logout()">Logout</button>
+      </div>
+
+    </div>
+
+    <!-- Page Content -->
+    <div class="content">
+      <router-outlet></router-outlet>
+    </div>
+
+  </div>
+
+</div>

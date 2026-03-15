@@ -32,6 +32,7 @@
               }
             ],
             "styles": [
+              "src/theme.less",
               "src/styles.scss"
             ],
             "scripts": [],
@@ -103,5 +104,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "1e35d814-6a15-4738-93c8-8269a35cb64f"
   }
 }
